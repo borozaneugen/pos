@@ -1,0 +1,9 @@
+{
+  "name": "@pos/api-client",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Typed HTTP clients for the POS services. Built on @pos/types + @pos/validators. Subpath exports are added per service (currently only /core).",
+  "exports": {
+    "./core": "./src/core/index.ts"
+  }
+}

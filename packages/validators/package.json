@@ -1,0 +1,8 @@
+{
+  "name": "@pos/validators",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Zod schemas as the single source of truth. Types are inferred and re-exported via @pos/types. Used by Nest controllers and Next forms.",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts"
+}
